@@ -1,22 +1,22 @@
 import React from 'react';
 import SearchBar from './SearchBar';
-import SpeciesButton from './SpeciesButton';
+import SpeciesButtonBar from './SpeciesButtonBar';
 
 
-const Header = ({ TYPES, selectedType, onTypeSelect }) => {
+const Header = () => {
   return (
-    <header >
-        <h1>What's Around Me</h1>
-        <SearchBar />   
-        <div className="species-buttons">
-            {TYPES.map((type) => (
-                <SpeciesButton
-                    key={type}
-                    species={type}
-                    onClick={() => onTypeSelect(type)}
-                />
-            ))}
+    <header style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px' }}>
+        <div>
+            <h1>What's Around Me</h1>
         </div>
+
+        <div>
+            <SearchBar />
+        </div> 
+
+        <div>
+            <SpeciesButtonBar />
+        </div>  
     </header>
   )
 }

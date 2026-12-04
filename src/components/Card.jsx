@@ -1,12 +1,12 @@
 
-const Card = () => {
+const Card = ({ species }) => {
 
     return (
         <div className="card">
-            <h2>Species Name</h2>
-            <p>Scientific Name</p>
-            <p>Type</p>
-            <p>Count</p>
+            <h2>{species.name}</h2>
+            <p>{species.scientificName}</p>
+            <p>{species.type}</p>
+            <p>{species.count}</p>
         </div>
     )
  }
